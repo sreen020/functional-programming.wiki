@@ -71,3 +71,12 @@ Morgen is er een eerste beoordeling op mijn repo. Vandaag heb ik hier veel tijd 
 Ook heb ik vandaag Victor z’n repo bekeken maar ik mocht alleen naar zijn codes kijken omdat hij de rest later vandaag of morgen nog wilt perfectioneren. 
 
 Ik heb veel positieve berichten gekregen over mijn repo, vooral over de onderzoeksvraag. Morgen ga ik aan de slag met D3, hier kijk ik eigenlijk de hele week al naar uit!
+
+Feedback hier terug te lezen:
+https://github.com/sreen020/functional-programming/issues
+
+
+***
+
+
+## 30-10-2020
