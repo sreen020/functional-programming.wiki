@@ -13,3 +13,6 @@
 - https://www.youtube.com/watch?v=vPEJSJMg4jY
 - https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84
 - https://www.youtube.com/watch?v=mXOGpcm19J8
+- https://curran.github.io/dataviz-course-2018/
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import
