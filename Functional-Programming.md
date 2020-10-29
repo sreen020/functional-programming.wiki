@@ -6,7 +6,7 @@ Uiteindelijk ben ik gaan kijken naar de data van vorig blok. Het leek me leuk om
 
 Ik heb gelijk een stuk meer zin in dit blok en mijn motivatie is weer helemaal 100%!!!!!!
 
-![](https://github.com/sreen020/functional-programming/blob/main/wikiImages/img-week-1.png)
+![](https://github.com/sreen020/functional-programming/tree/main/survey-data/wikiImages/img-week-1.png)
 
 
 ***
