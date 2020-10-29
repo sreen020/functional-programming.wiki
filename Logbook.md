@@ -19,3 +19,7 @@ Morgen ga ik dit concept afronden en kijken naar de dataset voor volgende week. 
 **Waar loop ik tegenaan?**<br>
 Op dit moment loop ik nergens meer tegenaan, eerder vandaag wel. Victor heeft mij hier mee geholpen. Ergens vandaag had ik ook +- een half uur waar ik niks van bergreep omdat mijn queryselector of getElementById niet werkte. Ik heb hier veel te lang naar gekeken en gescholden. Uiteindelijk kwam ik er achter dat ik de javascript bovenaan de html linkte…
 
+
+## 28-10-2020
+Vandaag hebben we een livecoding college gehad dat ging over modules. Dit college vond ik niet heel erg duidelijk dus ben ik zelf meer onderzoek gaan doen naar modules op internet. Ik heb hier veel verschillende manieren van in en exporteren gevonden. Ik ben nu opzoek naar de handigste. Ook heb k vandaag veel aan mijn readme gewerkt en de gekregen feedback ook gelijk verwerkt. Ik ga morgen vragen aan robert, Danny of Laurens om nog even persoonlijke feedback te krijgen op mijn readme. En dan wordt het voorbereiden op vrijdag.
+
