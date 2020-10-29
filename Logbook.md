@@ -62,3 +62,12 @@ https://github.com/sreen020/functional-programming/wiki/Functional-Programming
 ## 28-10-2020
 Vandaag hebben we een livecoding college gehad dat ging over modules. Dit college vond ik niet heel erg duidelijk dus ben ik zelf meer onderzoek gaan doen naar modules op internet. Ik heb hier veel verschillende manieren van in en exporteren gevonden. Ik ben nu opzoek naar de handigste. Ook heb k vandaag veel aan mijn readme gewerkt en de gekregen feedback ook gelijk verwerkt. Ik ga morgen vragen aan robert, Danny of Laurens om nog even persoonlijke feedback te krijgen op mijn readme. En dan wordt het voorbereiden op vrijdag.
 
+
+***
+
+## 29-10-2020
+Morgen is er een eerste beoordeling op mijn repo. Vandaag heb ik hier veel tijd in gestoken. Ik heb aan Danny, Chelsea, Gijs en Victor gevraagd of zij mijn repo even wilde bekijken. Hier heb ik goeie feedback op gekregen. Ik kwam ook tot de conclusie dat ik mijn survey-data en mijn rdw-data in dezelfde repo moest hebben. Dit zorgde voor enige conflicten waar zelfs Gijs zelf even geen raad mee wist, uiteindelijk kwam hij met een andere methode die gelukkig wel werkte. 
+
+Ook heb ik vandaag Victor z’n repo bekeken maar ik mocht alleen naar zijn codes kijken omdat hij de rest later vandaag of morgen nog wilt perfectioneren. 
+
+Ik heb veel positieve berichten gekregen over mijn repo, vooral over de onderzoeksvraag. Morgen ga ik aan de slag met D3, hier kijk ik eigenlijk de hele week al naar uit!
